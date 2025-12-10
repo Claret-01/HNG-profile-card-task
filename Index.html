@@ -3,10 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile Card</title>
+    <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!--navigation bar-->
+    <nav class="navbar" data-testid = "test-navigation">
+        <div class="nav-container">
+            <h1 class="nav-logo">Claret K</h1>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a herf ="#home" class="nav-link active" data-page="home"> Home</a>
+                </li>
+                <li class ="nav-item">
+                    <a href ="#about" class="nav-link" data-page="about">About Me</a>
+                </li>
+                <li class ="nav-item">
+                    <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!--Page Container-->
+    <main class="page-container">
+        <div id="home" class="page active" data-testid="test-home-page">
     <article class="profile-card" data-testid="test-profile-card">
         <header class="card-header">
             <h2 class="user-name" data-testid="test-user-name">Claret Kanyima</h2>
@@ -79,6 +100,47 @@
             </section>
         </div>
     </article>
+    </div>
+
+    <!--About Me Section-->
+    <div id="about" class="page" data-testid="test-about-page">
+        <article class ="about-content">
+            <header class="about-header">
+                <h2>About Me</h2>
+                <p>My journey and reflections in tech</p>
+            </header>
+
+            <section class="about-section" data-testid="test-about-bio">
+                <h3>My Bio</h3>
+                <p>I'm Claret Kanyima, a passionate frontend developer with a love for creating beautiful, functional web experiences. My journey in tech started with curiosity and has grown into a dedicated pursuit of mastery in web technologies.</p>
+            </section>
+            <section class="about-section" data-testid="test-about-goals">
+                <h3>Goals in This Program</h3>
+                <ul>
+                    <li>Master advanced Javascript concepts and frameworks</li>
+                    <li>Learn best practices for accessibility and responsive design</li>
+                    <li>Build a strong portfolio of real-world projects</li>
+                    <li>Collaborate with other developers and learn from peers</li>
+                    <li>Prepare for a successful career in frontend development</li>
+                    </ul>
+            </section>
+
+            <section class="about-section" data-test-id="test-about-confidence">
+                <h3>Areas of Low Confidence</h3>
+                <ul>
+                    <li>Advanced JavaScript concepts like closures and prototypes</li>
+                    <li>Complex CSS animations and transformations</li>
+                    <li>Working with APIs and handling asynchronous operations</li>
+                    <li>Testing and debugging complex applications</li>
+                </ul>
+            </section>
+
+            <section class="about-section" data-testid="test-about-extra">
+                <h3>Note To Future Self</h3>
+                <p>Remember why you started this journey. The challenges you face today are building the developer you'll become tomorrow. Stay curious, keep learning, and don't be afraid to ask for help. Every expert was once a beginner.</p>
+            </section>
+        </article>
+    </div>
 
     <script src="script.js"></script>
 </body>

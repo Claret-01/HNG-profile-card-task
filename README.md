@@ -65,7 +65,7 @@ cd profile-card
 
 Open index.html in your browser to view it.
 
-🔗 Live Site on Netlify - 
+🔗 Live Site on Github - https://claret-01.github.io/HNG-profile-card-task/ 
 
 🔗 GitHub Repository - https://github.com/Claret-01/HNG-profile-card-task.git
 
