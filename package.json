@@ -1,11 +1,11 @@
 {
-  "homepage": "https://claret-01.github.io/HNG-profile-card-task/",
-  "devDependencies": {
-    "gh-pages": "^6.3.0"
+  "name": "profile-card",
+  "version": "1.0.0",
+  "homepage": "https://claret-01.github.io/HNG-profile-card-task",
+  "scripts": {
+    "deploy": "gh-pages -d ."
   },
-  
-"script": {
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
-}
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  }
 }
