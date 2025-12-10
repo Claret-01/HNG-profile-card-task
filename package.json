@@ -1,7 +1,7 @@
 {
   "name": "profile-card",
   "version": "1.0.0",
-  "homepage": "https://claret-01.github.io/HNG-profile-card-task",
+  "homepage": "https://claret-01.github.io/HNG-profile-card-task/",
   "scripts": {
     "deploy": "gh-pages -d ."
   },
